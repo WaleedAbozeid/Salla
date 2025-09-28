@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "394392267918",
+    "project_id": "salla-f840a",
+    "storage_bucket": "salla-f840a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394392267918:android:c57805e602a44fdd7b6ddf",
+        "android_client_info": {
+          "package_name": "com.example.salla"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "394392267918-atq2t68l20tfj62btdm6lhoikkt8i4rq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7cJchw0FZfjR9fArsmXvYBZ0u_-C81D4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "394392267918-atq2t68l20tfj62btdm6lhoikkt8i4rq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
